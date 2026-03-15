@@ -1,0 +1,8 @@
+torch>=2.6
+torch-geometric>=2.7
+transformers>=4.30,<6.0
+scikit-learn>=1.5,<2.0
+numpy>=1.24
+pandas>=2.0
+pydriller>=2.0
+radon>=6.0
